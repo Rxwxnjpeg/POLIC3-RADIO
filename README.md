@@ -6,6 +6,8 @@
 
 ### [⬇ Download for Windows / Télécharger pour Windows](https://github.com/Rxwxnjpeg/POLIC3-RADIO/releases/latest/download/POLIC3_Radio.zip)
 
+**Now also inside the [POLIC3 Mods](https://github.com/Rxwxnjpeg/POLIC3-MODS) app, button "The radio"** · **Maintenant aussi dans l'appli [POLIC3 Mods](https://github.com/Rxwxnjpeg/POLIC3-MODS), bouton « La radio »**
+
 Free, one small file, no account to create · Gratuit, un petit fichier, aucun compte à créer
 
 <img src="radio.jpg" alt="POLIC3 Radio window: ten stations, Spotify and volume" width="360">
